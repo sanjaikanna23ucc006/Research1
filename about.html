@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About ASIN - The Accessible Startup Incubation Network. A research demonstration platform for inclusive entrepreneurship.">
+    <title>About ASIN | ASIN - Accessible Startup & Incubation Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Skip Link for Keyboard/Screen Reader Users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Accessibility Toolbar -->
+    <div class="accessibility-toolbar" role="region" aria-label="Accessibility options">
+        <div class="container">
+            <div class="accessibility-controls">
+                <label id="font-size-label">Text Size:</label>
+                <div class="font-size-controls" role="group" aria-labelledby="font-size-label">
+                    <button class="font-size-btn" data-size="small" aria-pressed="false"
+                        aria-label="Small text">A-</button>
+                    <button class="font-size-btn" data-size="default" aria-pressed="true"
+                        aria-label="Default text size">A</button>
+                    <button class="font-size-btn" data-size="large" aria-pressed="false"
+                        aria-label="Large text">A+</button>
+                    <button class="font-size-btn" data-size="x-large" aria-pressed="false"
+                        aria-label="Extra large text">A++</button>
+                </div>
+            </div>
+            <div class="accessibility-controls">
+                <button class="contrast-toggle" aria-pressed="false" aria-label="Toggle high contrast mode">
+                    ◐ High Contrast
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a href="index.html" class="site-logo" aria-label="ASIN Home">
+                <span class="logo-icon" aria-hidden="true">♿</span>
+                <span class="logo-text">ASIN Portal</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation"
+                aria-label="Toggle navigation menu">
+                ☰ Menu
+            </button>
+
+            <nav class="main-nav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list" id="main-navigation">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="opportunities.html" class="nav-link">Opportunities</a></li>
+                    <li><a href="assisted-application.html" class="nav-link">Apply</a></li>
+                    <li><a href="accessibility-support.html" class="nav-link">Support</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="about.html" class="nav-link" aria-current="page">About ASIN</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <div class="container">
+            <!-- Page Header -->
+            <header class="section-intro">
+                <h1>About ASIN</h1>
+                <p>
+                    The Accessible Startup Incubation Network (ASIN) is a research demonstration platform
+                    showing how the startup ecosystem can be redesigned to be truly inclusive.
+                </p>
+            </header>
+
+            <!-- What is ASIN -->
+            <section class="about-section" aria-labelledby="what-heading">
+                <h2 id="what-heading">What is ASIN?</h2>
+                <p>
+                    ASIN stands for <strong>Accessible Startup Incubation Network</strong>. This website
+                    is a prototype—a working model—that demonstrates how startup portals, incubators,
+                    and funding programs should be designed to include persons with disabilities (PwDs).
+                </p>
+                <p>
+                    <strong>This is not a commercial website.</strong> It is a research artifact created
+                    as part of an academic study on barriers faced by PwDs in accessing India's startup
+                    ecosystem.
+                </p>
+
+                <div class="research-highlight">
+                    <h3>Research Purpose</h3>
+                    <p>
+                        This platform demonstrates that with intentional design, the startup ecosystem
+                        can be made accessible without losing functionality or appeal. It serves as:
+                    </p>
+                    <ul style="padding-left: var(--space-lg);">
+                        <li style="margin-bottom: var(--space-sm);">A <strong>reference model</strong> for designers and
+                            developers</li>
+                        <li style="margin-bottom: var(--space-sm);">A <strong>policy tool</strong> for government
+                            agencies</li>
+                        <li style="margin-bottom: var(--space-sm);">An <strong>evaluation framework</strong> for
+                            existing platforms</li>
+                        <li style="margin-bottom: var(--space-sm);">A <strong>training resource</strong> for incubators
+                            and accelerators</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- The Research -->
+            <section class="about-section" aria-labelledby="research-heading">
+                <h2 id="research-heading">The Research Behind This Platform</h2>
+                <p>
+                    This platform is the outcome of research that identified five major barriers
+                    that prevent PwDs from participating in the startup ecosystem:
+                </p>
+
+                <ul class="barrier-list">
+                    <li>
+                        <strong>Digital Accessibility Barriers</strong><br>
+                        Websites that don't work with screen readers, lack keyboard navigation,
+                        or have poor contrast
+                    </li>
+                    <li>
+                        <strong>Information & Cognitive Barriers</strong><br>
+                        Complex language, jargon-heavy content, and information overload that
+                        makes understanding opportunities difficult
+                    </li>
+                    <li>
+                        <strong>Process Barriers</strong><br>
+                        Inaccessible application forms, PDF-only documents, time-limited processes,
+                        and complex documentation requirements
+                    </li>
+                    <li>
+                        <strong>Lack of Human Support</strong><br>
+                        No dedicated assistance, unclear contact channels, and institutions that
+                        place the burden of accessibility on the applicant
+                    </li>
+                    <li>
+                        <strong>Psychological & Belonging Barriers</strong><br>
+                        Platforms that don't acknowledge PwDs, use charity language, or make
+                        entrepreneurs feel like outsiders
+                    </li>
+                </ul>
+
+                <p class="mt-lg">
+                    Every feature on this website directly addresses one or more of these barriers.
+                </p>
+            </section>
+
+            <!-- Design Principles -->
+            <section class="about-section" aria-labelledby="principles-heading">
+                <h2 id="principles-heading">Design Principles</h2>
+                <p>This platform was built following these core principles:</p>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Accessibility First</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Accessibility features are not add-ons—they are the foundation.
+                                Every design decision starts with the question: "Is this accessible?"
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Plain Language</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                No jargon. No unnecessary complexity. Every piece of content is
+                                written in simple, clear language that anyone can understand.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">User Dignity</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                No charity language. Users are treated as capable entrepreneurs,
+                                not as recipients of help. Support is offered respectfully.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Low Cognitive Load</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Information is presented gradually. Choices are clear. Users are
+                                never overwhelmed with too much content at once.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Human Support Visible</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Help is always available and easy to find. Users can choose between
+                                self-service and assisted options at every step.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">No Time Pressure</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                All forms can be saved and continued later. There are no automatic
+                                timeouts or deadline-driven stress in the user experience.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Technical Standards -->
+            <section class="about-section" aria-labelledby="standards-heading">
+                <h2 id="standards-heading">Accessibility Standards</h2>
+                <p>This platform implements the following accessibility standards:</p>
+
+                <div class="card">
+                    <div class="card-content">
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <thead>
+                                <tr>
+                                    <th
+                                        style="text-align: left; padding: var(--space-md); border-bottom: 2px solid var(--border);">
+                                        Standard</th>
+                                    <th
+                                        style="text-align: left; padding: var(--space-md); border-bottom: 2px solid var(--border);">
+                                        Implementation</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        Keyboard Navigation</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">All
+                                        features accessible via Tab, Enter, and arrow keys</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Screen
+                                        Reader Support</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        Semantic HTML, ARIA labels, logical reading order</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Color
+                                        Contrast</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">WCAG
+                                        AA compliant (4.5:1 minimum contrast ratio)</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Text
+                                        Resizing</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        User-controlled font size up to 150%</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        Responsive Design</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Works
+                                        on all devices and at 200% zoom</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Form
+                                        Accessibility</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Clear
+                                        labels, error messages, logical focus order</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md);">Time Flexibility</td>
+                                    <td style="padding: var(--space-md);">No time limits, save and continue
+                                        functionality</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- For Policymakers -->
+            <section class="about-section" aria-labelledby="policy-heading">
+                <h2 id="policy-heading">For Policymakers & Institutions</h2>
+                <p>
+                    This platform demonstrates that accessible design is achievable and practical.
+                    We invite government agencies, incubators, and funding organizations to:
+                </p>
+
+                <div class="commitment-section">
+                    <ul class="commitment-list">
+                        <li>Use this platform as a reference when building or evaluating portals</li>
+                        <li>Adopt the accessibility standards demonstrated here</li>
+                        <li>Include accessibility requirements in all procurement and design processes</li>
+                        <li>Train your teams on inclusive design practices</li>
+                        <li>Ensure human support is available for all applicants who need it</li>
+                    </ul>
+                </div>
+
+                <p>
+                    <strong>Accessibility is not expensive or difficult when it is part of the design
+                        from the start.</strong> This platform proves that inclusive design can be professional,
+                    attractive, and fully functional.
+                </p>
+            </section>
+
+            <!-- Scalability -->
+            <section class="about-section" aria-labelledby="scale-heading">
+                <h2 id="scale-heading">Scalability & Adoption</h2>
+                <p>
+                    This platform is designed to be scalable and adaptable. The design patterns
+                    and principles used here can be applied to:
+                </p>
+
+                <ul style="padding-left: var(--space-lg);">
+                    <li style="margin-bottom: var(--space-sm);">State and central government startup portals</li>
+                    <li style="margin-bottom: var(--space-sm);">University incubation centers</li>
+                    <li style="margin-bottom: var(--space-sm);">Private accelerators and funding platforms</li>
+                    <li style="margin-bottom: var(--space-sm);">Corporate CSR and innovation programs</li>
+                    <li style="margin-bottom: var(--space-sm);">International development organization portals</li>
+                </ul>
+
+                <p>
+                    The code, design patterns, and documentation from this project are available
+                    for reference and adaptation by institutions committed to inclusive design.
+                </p>
+            </section>
+
+            <!-- Contact for Research -->
+            <section class="about-section" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Contact & Collaboration</h2>
+                <p>
+                    For questions about this research project, collaboration inquiries, or to
+                    request access to the full research findings, please contact:
+                </p>
+
+                <div class="card" style="max-width: 500px;">
+                    <div class="card-content">
+                        <p style="margin-bottom: var(--space-sm);">
+                            <strong>Research Team</strong>
+                        </p>
+                        <p style="margin-bottom: var(--space-sm);">
+                            Email: <a href="mailto:research@asin-portal.org">research@asin-portal.org</a>
+                        </p>
+                        <p>
+                            We welcome feedback, suggestions, and collaboration from researchers,
+                            policymakers, and disability rights advocates.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prototype Disclaimer -->
+            <section class="commitment-section mt-xl" aria-labelledby="disclaimer-heading">
+                <h2 id="disclaimer-heading">Important Note</h2>
+                <p>
+                    <strong>This is a prototype/demonstration website.</strong> The opportunities,
+                    contacts, and organizations mentioned are illustrative. No actual applications
+                    are processed through this platform.
+                </p>
+                <p>
+                    The purpose of this website is to demonstrate accessible design principles
+                    and serve as a reference model for institutions building real platforms.
+                </p>
+            </section>
+
+            <!-- Quote -->
+            <section class="mt-xl text-center" aria-labelledby="quote-heading">
+                <h2 id="quote-heading" class="visually-hidden">Our Guiding Principle</h2>
+                <blockquote
+                    style="font-size: var(--font-size-h3); font-style: italic; color: var(--primary-dark); max-width: var(--container-narrow); margin: 0 auto;">
+                    "Accessibility is not an add-on; it is the foundation."
+                </blockquote>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>About ASIN</h4>
+                <p>
+                    The Accessible Startup Incubation Network (ASIN) is a research demonstration
+                    platform showing how the startup ecosystem can be redesigned to be inclusive.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="assisted-application.html">Apply with Support</a></li>
+                    <li><a href="resources.html">Learning Resources</a></li>
+                    <li><a href="accessibility-support.html">Accessibility Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>
+                    Email: <a href="mailto:support@asin-portal.org">support@asin-portal.org</a><br>
+                    Phone: <a href="tel:+911800123456">1800-123-456</a> (Toll Free)
+                </p>
+                <p>We respond within 2 business days.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 ASIN Portal | Research Demonstration Platform |
+                <a href="about.html">About This Project</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="accessibility.js"></script>
+</body>
+
+</html>

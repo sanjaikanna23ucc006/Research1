@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get accessibility support for using the ASIN portal. We are committed to helping you access all opportunities.">
+    <title>Accessibility Support | ASIN - Accessible Startup & Incubation Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Skip Link for Keyboard/Screen Reader Users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Accessibility Toolbar -->
+    <div class="accessibility-toolbar" role="region" aria-label="Accessibility options">
+        <div class="container">
+            <div class="accessibility-controls">
+                <label id="font-size-label">Text Size:</label>
+                <div class="font-size-controls" role="group" aria-labelledby="font-size-label">
+                    <button class="font-size-btn" data-size="small" aria-pressed="false"
+                        aria-label="Small text">A-</button>
+                    <button class="font-size-btn" data-size="default" aria-pressed="true"
+                        aria-label="Default text size">A</button>
+                    <button class="font-size-btn" data-size="large" aria-pressed="false"
+                        aria-label="Large text">A+</button>
+                    <button class="font-size-btn" data-size="x-large" aria-pressed="false"
+                        aria-label="Extra large text">A++</button>
+                </div>
+            </div>
+            <div class="accessibility-controls">
+                <button class="contrast-toggle" aria-pressed="false" aria-label="Toggle high contrast mode">
+                    ◐ High Contrast
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a href="index.html" class="site-logo" aria-label="ASIN Home">
+                <span class="logo-icon" aria-hidden="true">♿</span>
+                <span class="logo-text">ASIN Portal</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-navigation"
+                aria-label="Toggle navigation menu">
+                ☰ Menu
+            </button>
+
+            <nav class="main-nav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list" id="main-navigation">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="opportunities.html" class="nav-link">Opportunities</a></li>
+                    <li><a href="assisted-application.html" class="nav-link">Apply</a></li>
+                    <li><a href="accessibility-support.html" class="nav-link" aria-current="page">Support</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="about.html" class="nav-link">About ASIN</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <div class="container">
+            <!-- Page Header -->
+            <header class="section-intro">
+                <h1>Accessibility Support</h1>
+                <p>
+                    We are committed to making this platform accessible to everyone.
+                    If you face any barrier, we will work to remove it.
+                </p>
+            </header>
+
+            <!-- Our Commitment Section -->
+            <section class="commitment-section" aria-labelledby="commitment-heading">
+                <h2 id="commitment-heading">Our Accessibility Commitment</h2>
+                <p>
+                    <strong>We take responsibility for accessibility.</strong>
+                    It is not your job to adapt to us—it is our job to ensure you can access everything we offer.
+                </p>
+                <ul class="commitment-list">
+                    <li>We will respond to all accessibility queries within 2 business days</li>
+                    <li>We will provide information in alternative formats upon request</li>
+                    <li>We will make reasonable adjustments to our processes for your needs</li>
+                    <li>We will continuously improve based on your feedback</li>
+                    <li>We will never ask you to prove why you need accessibility support</li>
+                </ul>
+            </section>
+
+            <!-- Contact Options -->
+            <section class="mt-xl" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">How to Reach Us</h2>
+                <p>Choose whichever way is most comfortable for you:</p>
+
+                <div class="contact-options">
+                    <!-- Phone -->
+                    <article class="contact-option" aria-labelledby="contact-phone-title">
+                        <div class="contact-icon" aria-hidden="true">📞</div>
+                        <h3 id="contact-phone-title">Call Us</h3>
+                        <p>Speak directly with our support team</p>
+                        <p class="contact-detail">
+                            <a href="tel:+911800123456">1800-123-456</a>
+                        </p>
+                        <p style="font-size: var(--font-size-small); color: var(--text-muted);">
+                            Toll-free | Mon-Sat, 9 AM - 6 PM
+                        </p>
+                    </article>
+
+                    <!-- Email -->
+                    <article class="contact-option" aria-labelledby="contact-email-title">
+                        <div class="contact-icon" aria-hidden="true">✉️</div>
+                        <h3 id="contact-email-title">Email Us</h3>
+                        <p>We respond within 2 business days</p>
+                        <p class="contact-detail">
+                            <a href="mailto:accessibility@asin-portal.org">accessibility@asin-portal.org</a>
+                        </p>
+                        <p style="font-size: var(--font-size-small); color: var(--text-muted);">
+                            Dedicated accessibility email
+                        </p>
+                    </article>
+
+                    <!-- Video Call -->
+                    <article class="contact-option" aria-labelledby="contact-video-title">
+                        <div class="contact-icon" aria-hidden="true">🎥</div>
+                        <h3 id="contact-video-title">Video Call</h3>
+                        <p>For sign language or visual communication</p>
+                        <p class="contact-detail">
+                            <a href="#request-form">Schedule a Call</a>
+                        </p>
+                        <p style="font-size: var(--font-size-small); color: var(--text-muted);">
+                            Sign language interpreters available
+                        </p>
+                    </article>
+
+                    <!-- WhatsApp -->
+                    <article class="contact-option" aria-labelledby="contact-whatsapp-title">
+                        <div class="contact-icon" aria-hidden="true">💬</div>
+                        <h3 id="contact-whatsapp-title">WhatsApp</h3>
+                        <p>Text-based support</p>
+                        <p class="contact-detail">
+                            <a href="https://wa.me/911800123456">+91 1800-123-456</a>
+                        </p>
+                        <p style="font-size: var(--font-size-small); color: var(--text-muted);">
+                            Text only, no voice calls
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Support Request Form -->
+            <section id="request-form" class="mt-xl" aria-labelledby="request-heading">
+                <h2 id="request-heading">Request Accessibility Support</h2>
+                <p>
+                    Use this form to request specific accessibility support or report a barrier
+                    you've encountered on our platform.
+                </p>
+
+                <form id="support-form" data-validate class="container-narrow">
+                    <div class="form-group">
+                        <label for="support-name" class="form-label">
+                            Your Name <span class="required" aria-label="required">*</span>
+                        </label>
+                        <input type="text" id="support-name" name="name" class="form-input" required autocomplete="name"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-contact" class="form-label">
+                            How Should We Contact You? <span class="required" aria-label="required">*</span>
+                        </label>
+                        <input type="text" id="support-contact" name="contact" class="form-input" required
+                            aria-required="true" placeholder="Phone number or email address">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-type" class="form-label">
+                            Type of Request
+                        </label>
+                        <select id="support-type" name="supportType" class="form-select">
+                            <option value="general">General accessibility question</option>
+                            <option value="barrier">Report an accessibility barrier</option>
+                            <option value="format">Request alternative format</option>
+                            <option value="assistance">Request application assistance</option>
+                            <option value="interpreter">Request sign language interpreter</option>
+                            <option value="technical">Technical accessibility issue</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-detail" class="form-label">
+                            Please Describe Your Request <span class="required" aria-label="required">*</span>
+                        </label>
+                        <textarea id="support-detail" name="detail" class="form-textarea" required aria-required="true"
+                            placeholder="Tell us what support you need or what barrier you encountered. Include as much detail as you can."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="support-urgency" class="form-label">
+                            How Urgent Is This?
+                        </label>
+                        <select id="support-urgency" name="urgency" class="form-select">
+                            <option value="normal">Not urgent - respond when you can</option>
+                            <option value="soon">Somewhat urgent - need response within 1 day</option>
+                            <option value="urgent">Urgent - blocking me from completing an application</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">
+                        Submit Request
+                    </button>
+                </form>
+            </section>
+
+            <!-- Expected Response Times -->
+            <section class="mt-xl" aria-labelledby="response-heading">
+                <h2 id="response-heading">What to Expect</h2>
+
+                <div class="card">
+                    <div class="card-content">
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <thead>
+                                <tr>
+                                    <th
+                                        style="text-align: left; padding: var(--space-md); border-bottom: 2px solid var(--border);">
+                                        Request Type</th>
+                                    <th
+                                        style="text-align: left; padding: var(--space-md); border-bottom: 2px solid var(--border);">
+                                        Response Time</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">Urgent
+                                        accessibility barriers</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        <strong>Within 4 hours</strong></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        Application assistance</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        <strong>Within 1 business day</strong></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        Alternative format requests</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        <strong>Within 2 business days</strong></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        General questions</td>
+                                    <td style="padding: var(--space-md); border-bottom: 1px solid var(--border);">
+                                        <strong>Within 2 business days</strong></td>
+                                </tr>
+                                <tr>
+                                    <td style="padding: var(--space-md);">Sign language interpreter scheduling</td>
+                                    <td style="padding: var(--space-md);"><strong>Within 3 business days</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section class="mt-xl" aria-labelledby="feedback-heading">
+                <h2 id="feedback-heading">Help Us Improve</h2>
+                <p>
+                    Your feedback makes this platform better for everyone. Tell us about your experience—
+                    what worked well and what we can improve.
+                </p>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Share Your Feedback</h3>
+                    </div>
+                    <div class="card-content">
+                        <p>We welcome all feedback, including:</p>
+                        <ul style="padding-left: var(--space-lg); margin-bottom: var(--space-lg);">
+                            <li style="margin-bottom: var(--space-sm);">Suggestions for improving accessibility</li>
+                            <li style="margin-bottom: var(--space-sm);">Reports of barriers or difficulties</li>
+                            <li style="margin-bottom: var(--space-sm);">Ideas for new features or support options</li>
+                            <li style="margin-bottom: var(--space-sm);">Positive experiences you'd like to share</li>
+                        </ul>
+                    </div>
+                    <div class="card-actions">
+                        <a href="mailto:feedback@asin-portal.org" class="btn btn-outline">
+                            Send Feedback by Email
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Accessibility Features Summary -->
+            <section class="mt-xl" aria-labelledby="features-heading">
+                <h2 id="features-heading">Accessibility Features on This Website</h2>
+                <p>This website includes the following accessibility features:</p>
+
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">⌨️ Keyboard Navigation</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                All features can be accessed using only a keyboard.
+                                Use Tab to move between elements and Enter to activate.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">🔊 Screen Reader Support</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                The website is designed to work with screen readers.
+                                All content has proper labels and structure.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">🔠 Text Size Controls</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Increase or decrease text size using the buttons at the top of every page.
+                                Your preference is saved automatically.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">◐ High Contrast Mode</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                Switch to high contrast colors for better visibility.
+                                This preference is also saved automatically.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">📱 Responsive Design</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                The website works on all devices and screen sizes.
+                                It also works when zoomed up to 200%.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">⏱️ No Time Limits</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>
+                                There are no time limits on any forms or content.
+                                Take as much time as you need.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>About ASIN</h4>
+                <p>
+                    The Accessible Startup Incubation Network (ASIN) is a research demonstration
+                    platform showing how the startup ecosystem can be redesigned to be inclusive.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="opportunities.html">Opportunities</a></li>
+                    <li><a href="assisted-application.html">Apply with Support</a></li>
+                    <li><a href="resources.html">Learning Resources</a></li>
+                    <li><a href="accessibility-support.html">Accessibility Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>
+                    Email: <a href="mailto:support@asin-portal.org">support@asin-portal.org</a><br>
+                    Phone: <a href="tel:+911800123456">1800-123-456</a> (Toll Free)
+                </p>
+                <p>We respond within 2 business days.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 ASIN Portal | Research Demonstration Platform |
+                <a href="about.html">About This Project</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="accessibility.js"></script>
+</body>
+
+</html>
